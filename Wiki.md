@@ -18,7 +18,9 @@ https://github.com/coredataglobal/RelayFi/blob/main/Drivers/CH34x_Install_Window
 
 * Now Configure the WiFi using WiFi Manager. It supports only 2.4GHz routers.
 * once configured, it will show the connected IP address on the serial monitor. Now visit the device by entering the IP address on your browser, Make sure your PC/Laptop is connected to the same network.
-* Now navigate to **configuration >> Configure Module**, then select the Module Type as **ESP32-DevKit (1)**, and configure the pinout as follows.
+* Now navigate to **configuration >> Configure Module**, then select the Module Type as **ESP32-DevKit (1)**, and configure the pinout as follows and click on save to save the configuration. It will reboot the system.
 <p align="center">
 <img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_pinout.PNG?raw=true" width="500" height="500" />
 </p>
+* Now the webpage will appear like this after reboot, One can control the relay from by pressing these buttons.
+![image](https://user-images.githubusercontent.com/114281669/194279520-ba7696b2-3015-4a56-8c80-edff344f101e.png)
