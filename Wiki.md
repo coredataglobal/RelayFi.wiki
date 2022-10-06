@@ -14,3 +14,5 @@ https://tasmota.github.io/install/
 
 https://github.com/coredataglobal/RelayFi/blob/main/Drivers/CH34x_Install_Windows_v3_4.EXE
 
+* Now Configure the WiFi using WiFi Manager. It supports only 2.4GHz routers.
+* once configured, it will show the connected IP address on the serial monitor. Now visit the device by entering the IP address on your browser, Make sure your PC/Laptop is connected on same network.
