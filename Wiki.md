@@ -10,9 +10,13 @@ Welcome to the RelayFi wiki! Here you can find the documentation related to Rela
       
 https://tasmota.github.io/install/
 
+<img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_install.png?raw=true" width="500" height="500" />
+
 * If the COM port is not appearing after connecting the board, You have to install CH340 Driver. you can download and install it from the below link.
 
 https://github.com/coredataglobal/RelayFi/blob/main/Drivers/CH34x_Install_Windows_v3_4.EXE
 
 * Now Configure the WiFi using WiFi Manager. It supports only 2.4GHz routers.
-* once configured, it will show the connected IP address on the serial monitor. Now visit the device by entering the IP address on your browser, Make sure your PC/Laptop is connected on same network.
+* once configured, it will show the connected IP address on the serial monitor. Now visit the device by entering the IP address on your browser, Make sure your PC/Laptop is connected to the same network.
+* Now navigate to configuration >> Configure Module, then select the Module Type as ESP32-DevKit (1), and configure the pinout as follows.
+<img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_pinout.PNG?raw=true" width="500" height="500" />
