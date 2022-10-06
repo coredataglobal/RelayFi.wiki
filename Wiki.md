@@ -24,5 +24,5 @@ https://github.com/coredataglobal/RelayFi/blob/main/Drivers/CH34x_Install_Window
 </p>
 * Now the webpage will appear like this after reboot, One can control the relay from by pressing these buttons.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/114281669/194279520-ba7696b2-3015-4a56-8c80-edff344f101e.png" />
+<img src="https://user-images.githubusercontent.com/114281669/194279520-ba7696b2-3015-4a56-8c80-edff344f101e.png" width="500" height="500" />
 </p>
