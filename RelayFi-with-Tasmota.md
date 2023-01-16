@@ -9,6 +9,14 @@ Welcome to the RelayFi wiki! Here you can find the documentation related to Rela
 * Visit the link below and follow the on-screen instruction from the TASMOTA web installer webpage.
       
 https://tasmota.github.io/install/
+
+* Now select the tasmota version according to your region and device as ESP32.
+
+<p align="center">
+<img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_select.png?raw=true" width="700" height="400" />
+</p>
+
+* Now click on connect button and select COM port. 
 <p align="center">
 <img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_install.png?raw=true" width="700" height="400" />
 </p>
