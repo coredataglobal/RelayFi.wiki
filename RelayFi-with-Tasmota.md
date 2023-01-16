@@ -13,7 +13,7 @@ https://tasmota.github.io/install/
 * Now select the tasmota version according to your region and device as ESP32.
 
 <p align="center">
-<img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota_select.png?raw=true" width="700" height="400" />
+<img src="https://github.com/coredataglobal/RelayFi/blob/main/Images/tasmota-select.png?raw=true" width="700" height="400" />
 </p>
 
 * Now click on connect button and select COM port. 
